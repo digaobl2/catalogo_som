@@ -1,7 +1,6 @@
 # lista de tarefas
 
 # PARA FAZER
-- subir o repositorio git para o github
 - instalar uv
 - iniciar projeto com uv
 - instalar Fastapi
@@ -10,3 +9,4 @@
 
 # FEITO
 - criar um repositorio git
+- subir o repositorio git para o github
